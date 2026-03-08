@@ -1,0 +1,32 @@
+# ── Secret keys — NEVER commit these ──
+.env
+
+# ── Virtual environment ──
+masood/
+venv/
+env/
+.venv/
+
+# ── Python cache ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── Uploaded data files ──
+data/
+
+# ── Streamlit secrets ──
+.streamlit/secrets.toml
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+
+# ── FAISS index cache ──
+*.faiss
+*.pkl
+
+
+git add .gitignore
+git commit -m "Ignore .env file"

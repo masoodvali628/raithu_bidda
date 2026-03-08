@@ -1,0 +1,33 @@
+# ============================================================
+#   Raithu Bidda AI — Python Dependencies
+#   Install with: pip install -r requirements.txt
+# ============================================================
+
+# UI Framework
+streamlit
+
+# Groq LLM (Free & Fast)
+groq
+
+# LangChain (RAG Pipeline)
+langchain
+langchain-community
+langchain-groq
+
+# Vector Store
+faiss-cpu
+
+# Embeddings (Free, no API key needed)
+sentence-transformers
+
+# Document Loaders
+pypdf
+
+# Image Processing
+Pillow
+
+# Environment Variables
+python-dotenv
+
+# HTTP Requests
+requests
